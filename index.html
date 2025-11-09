@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book your perfect ride with Bodhify Car Rentals. Affordable, reliable, and easy to book online." />
+  <title>Bodhify Car Rentals - Book Your Ride</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #1a1a1a;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+      font-size: 1.6em;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #222;
+    }
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    label {
+      font-weight: 600;
+      margin-bottom: 5px;
+      display: block;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1em;
+    }
+    textarea {
+      resize: none;
+      grid-column: span 2;
+    }
+    button {
+      grid-column: span 2;
+      background: #1a73e8;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+    button:hover {
+      background: #0f5dd3;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #555;
+      font-size: 0.9em;
+      background: #f1f1f1;
+      margin-top: 40px;
+    }
+    @media (max-width: 600px) {
+      form {
+        grid-template-columns: 1fr;
+      }
+      textarea, button {
+        grid-column: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>Bodhify Car Rentals</header>
+
+  <div class="container">
+    <h2>Book Your Car</h2>
+    <form action="#" method="post" id="bookingForm">
+      <div>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required />
+      </div>
+      <div>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required />
+      </div>
+      <div>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required />
+      </div>
+      <div>
+        <label for="car">Select Car</label>
+        <select id="car" name="car" required>
+          <option value="">-- Choose a car --</option>
+          <option value="hatchback">Hatchback</option>
+          <option value="sedan">Sedan</option>
+          <option value="suv">SUV</option>
+          <option value="luxury">Luxury</option>
+        </select>
+      </div>
+      <div>
+        <label for="pickup">Pickup Location</label>
+        <input type="text" id="pickup" name="pickup" placeholder="Enter pickup location" required />
+      </div>
+      <div>
+        <label for="drop">Drop Location</label>
+        <input type="text" id="drop" name="drop" placeholder="Enter drop location" required />
+      </div>
+      <div>
+        <label for="pickupDate">Pickup Date</label>
+        <input type="date" id="pickupDate" name="pickupDate" required />
+      </div>
+      <div>
+        <label for="returnDate">Return Date</label>
+        <input type="date" id="returnDate" name="returnDate" required />
+      </div>
+      <textarea name="message" id="message" rows="3" placeholder="Additional requests or notes..."></textarea>
+      <button type="submit">Book Now</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2025 Bodhify Rentals — Your ride, your comfort, our promise.
+  </footer>
+
+  <!-- Zoho SalesIQ Live Chat Integration -->
+  <script>
+    window.$zoho = window.$zoho || {};
+    $zoho.salesiq = $zoho.salesiq || { ready: function () {} };
+  </script>
+  <script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siq9c3c8025f0994aacbbc00a79f892e6df0628178a8d77026a09b0841bd0dd1fb5" defer></script>
+
+  <script>
+    // Simple client-side alert for demo purposes
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert("Thank you! Your booking has been submitted. Our team will contact you soon.");
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
